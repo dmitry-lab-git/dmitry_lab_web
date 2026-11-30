@@ -26,21 +26,10 @@ dmitry_lab_web/
     ├── projects.html       # Separate projects page
     ├── repair.html         # Separate Repair domain page
     └── resources.html      # Standalone resources directory
+
 Conventions
 - Modular files kept compact and easy to maintain (under 200 lines per file).
 - Separate pages (pages/*.html) and external resources are kept out of the main portal hub to avoid clutter.
 - Digital Systems (direction.html?slug=digital-systems) documents the evolution of Ledger across UVR-000..UVR-057.
 - MD
 wc -l "$REPO_DIR/README.md" "$REPO_DIR"/.html "$REPO_DIR"/pages/.html "$REPO_DIR"/css/.css "$REPO_DIR"/js/.js "$REPO_DIR"/data/*.json
-if [ ! -d "$REPO_DIR/.git" ]; then
-git init -b main
-fi
-if git remote get-url origin >/dev/null 2>&1; then
-git remote set-url origin "$REMOTE_URL"
-else
-git remote add origin "$REMOTE_URL"
-fi
-git add -A
-git status -s
-git commit -m "feat: scaffold dmitry_lab_web portal, digital systems ledger view, and README"
-git push -u origin main
