@@ -6,13 +6,13 @@
     top: 100%;
     left: 0;
     min-width: 260px;
-    max-width: calc(100vw - 32px);
+    max-width: calc(100vw - 36px);
     padding: 8px;
     background-color: var(--bg-surface);
     border: 1px solid var(--border-subtle);
     border-radius: var(--radius-md);
     box-shadow: 0 12px 28px -8px rgba(15, 23, 42, 0.14);
-    z-index: 200;
+    z-index: 300;
 }
 
 @media (hover: hover) {
@@ -63,8 +63,9 @@
     letter-spacing: -0.02em;
     margin-bottom: 12px;
     max-width: 780px;
+    padding-inline: 2px;
 }
-.hero-lead { font-size: 17px; color: var(--text-muted); max-width: 780px; margin-bottom: 0; }
+.hero-lead { font-size: 17px; color: var(--text-muted); max-width: 780px; margin-bottom: 0; padding-inline: 2px; }
 .panel { padding: 20px; }
 .panel h3 { font-size: 18px; font-weight: 600; margin-bottom: 8px; }
 
@@ -103,9 +104,10 @@
 }
 
 @media (max-width: 680px) {
-    .hero { margin-top: 16px; padding: 20px 16px; }
-    .hero-lead { font-size: 15px; line-height: 1.55; }
-    .panel, .dir-card { padding: 16px; }
-    .panel h3, .dir-card h3 { font-size: 16px; }
-    .dropdown-menu { min-width: 220px; max-width: calc(100vw - 32px); }
+    .hero { margin-top: 16px; padding: 20px 18px; }
+    .hero h1 { padding-inline: 4px; }
+    .hero-lead { font-size: 15px; line-height: 1.55; padding-inline: 4px; }
+    .panel, .dir-card { padding: 16px 18px; }
+    .panel h3, .dir-card h3 { font-size: 16px; padding-inline: 2px; }
+    .dropdown-menu { min-width: 220px; max-width: calc(100vw - 36px); }
 }
