@@ -3,13 +3,13 @@
     "name": "Culinary",
     "kind": "Standalone Site",
     "url": "https://dmitry-lab-git.github.io/culinary/",
-    "description": "Separate web resource dedicated to culinary processes and publications."
+    "description": "Separate culinary web resource."
   },
   {
     "name": "Digital Living Room",
     "kind": "Web Hub",
     "url": "https://dmitry-lab-git.github.io/projects/",
-    "description": "Public hub and operational status view."
+    "description": "Public showcase and operational status hub."
   },
   {
     "name": "GitHub — dmitry-lab-git",

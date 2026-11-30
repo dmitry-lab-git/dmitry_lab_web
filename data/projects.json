@@ -1,23 +1,37 @@
 [
   {
-    "slug": "ledger-core",
-    "title": "Ledger & Audit Engine",
+    "slug": "finance",
+    "title": "Finance",
     "direction": "digital-systems",
     "status": "Active",
-    "summary": "PostgreSQL UUID transaction core, sign-inverted refunds, AIVE validation, and Reflex PWA modules."
+    "summary": "Ledger transaction register, account balance logic, reconciliation, and audit pipeline."
   },
   {
-    "slug": "home-os-concept",
-    "title": "Home OS Architecture",
-    "direction": "household-erp",
-    "status": "Concept",
-    "summary": "Unified household operating model separating data structures, event history, and standalone interfaces."
-  },
-  {
-    "slug": "repair-domain",
-    "title": "Repair & Upkeep",
+    "slug": "gardening",
+    "title": "Gardening",
     "direction": "household",
-    "status": "Ongoing",
-    "summary": "Practical equipment maintenance, restoration, and technical upkeep on a dedicated page."
+    "status": "Active",
+    "summary": "Event-sourced plant lifecycle, container tracking, and physical stock logs."
+  },
+  {
+    "slug": "repair",
+    "title": "Repair",
+    "direction": "household",
+    "status": "Active",
+    "summary": "Equipment maintenance, diagnostics, restoration, and technical upkeep."
+  },
+  {
+    "slug": "textile",
+    "title": "Textile",
+    "direction": "engineering",
+    "status": "Active",
+    "summary": "Practical textile production, materials work, and craft operations."
+  },
+  {
+    "slug": "development",
+    "title": "Development",
+    "direction": "digital-systems",
+    "status": "Active",
+    "summary": "PostgreSQL schemas, Reflex PWA modules, automation workers, and web portals."
   }
 ]

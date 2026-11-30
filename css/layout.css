@@ -19,7 +19,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 20px;
+    gap: 16px;
 }
 
 .brand-mark {
@@ -31,6 +31,7 @@
     font-size: 15px;
     font-weight: 600;
     color: var(--text-main);
+    white-space: nowrap;
 }
 
 .brand-dot {
@@ -38,6 +39,7 @@
     height: 10px;
     border-radius: 2px;
     background-color: var(--accent-teal);
+    flex-shrink: 0;
 }
 
 .site-nav {
@@ -60,8 +62,10 @@
     color: var(--text-muted);
     background: none;
     border: none;
-    padding: 8px 0;
+    padding: 8px 4px;
+    min-height: 40px;
     cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
 }
 
 .site-nav > a:hover,
@@ -109,7 +113,15 @@
 @media (max-width: 960px) {
     .grid-3, .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
 @media (max-width: 680px) {
     .container { padding: 0 16px; }
-    .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+    .header-inner { padding: 10px 0; gap: 8px 12px; flex-wrap: wrap; }
+    .site-nav { gap: 4px 12px; width: 100%; justify-content: flex-start; }
+    .site-nav > a, .dropdown-trigger { font-size: 13px; padding: 6px 2px; min-height: 36px; }
+    .section { margin-top: 32px; }
+    .section-head h2 { font-size: 20px; padding-left: 12px; }
+    .section-head p { font-size: 14px; padding-left: 16px; }
+    .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; gap: 14px; }
+    .site-footer { margin-top: 44px; padding: 20px 0; }
 }

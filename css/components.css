@@ -6,6 +6,7 @@
     top: 100%;
     left: 0;
     min-width: 260px;
+    max-width: calc(100vw - 32px);
     padding: 8px;
     background-color: var(--bg-surface);
     border: 1px solid var(--border-subtle);
@@ -28,6 +29,7 @@
     border-radius: var(--radius-sm);
     text-decoration: none;
     color: var(--text-main);
+    min-height: 40px;
 }
 .dropdown-menu a:hover { background-color: var(--mint-surface); color: var(--accent-teal-hover); }
 .dropdown-menu span { font-size: 12px; color: var(--text-muted); }
@@ -51,10 +53,11 @@
     background-color: var(--mint-surface);
     border: 1px solid var(--aqua-border);
     color: var(--accent-teal-hover);
+    overflow-wrap: anywhere;
 }
 
 .hero h1 {
-    font-size: clamp(28px, 3.6vw, 40px);
+    font-size: clamp(26px, 3.6vw, 40px);
     font-weight: 600;
     line-height: 1.18;
     letter-spacing: -0.02em;
@@ -86,3 +89,23 @@
 .dir-card .mono { font-size: 11px; font-weight: 600; color: var(--accent-teal-hover); }
 .dir-card h3 { font-size: 18px; font-weight: 600; margin-bottom: 2px; }
 .dir-card p { font-size: 14px; color: var(--text-muted); margin-bottom: 0; }
+
+.flow-box {
+    margin-top: 16px;
+    padding: 12px 16px;
+    border-radius: var(--radius-md);
+    background-color: var(--mint-surface);
+    border: 1px solid var(--aqua-border);
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--accent-teal-hover);
+    overflow-x: auto;
+}
+
+@media (max-width: 680px) {
+    .hero { margin-top: 16px; padding: 20px 16px; }
+    .hero-lead { font-size: 15px; line-height: 1.55; }
+    .panel, .dir-card { padding: 16px; }
+    .panel h3, .dir-card h3 { font-size: 16px; }
+    .dropdown-menu { min-width: 220px; max-width: calc(100vw - 32px); }
+}

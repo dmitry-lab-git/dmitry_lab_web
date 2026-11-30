@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home OS — Dmitry Lab</title>
-    <meta name="description" content="Conceptual overview of Home OS in Dmitry Lab.">
+    <title>Home OS — VER-004 Architecture · Dmitry Lab</title>
+    <meta name="description" content="VER-004 Knowledge Kernel Architecture specification for Dmitry Lab Home Operating System.">
     <meta name="theme-color" content="#0F766E">
     <link rel="stylesheet" href="../css/tokens.css">
     <link rel="stylesheet" href="../css/layout.css">
@@ -33,40 +33,108 @@
                 <div class="dropdown">
                     <button class="dropdown-trigger" type="button" aria-expanded="false">Pages &amp; Resources <span>▾</span></button>
                     <div class="dropdown-menu">
-                        <a href="home-os.html">Home OS<span>Conceptual overview</span></a>
+                        <a href="home-os.html">Home OS<span>VER-004 Knowledge Kernel</span></a>
                         <a href="projects.html">Projects<span>Separate projects page</span></a>
                         <a href="repair.html">Repair<span>Separate domain page</span></a>
                         <a href="resources.html">Resources<span>Standalone hubs &amp; links</span></a>
                         <div class="dropdown-divider"></div>
                         <a href="https://dmitry-lab-git.github.io/culinary/" target="_blank" rel="noopener">Culinary ↗<span>Separate web resource</span></a>
+                        <a href="https://dmitry-lab-git.github.io/projects/" target="_blank" rel="noopener">Digital Living Room ↗<span>Guest hub</span></a>
                         <a href="https://github.com/dmitry-lab-git" target="_blank" rel="noopener">GitHub ↗<span>Repositories &amp; docs</span></a>
                     </div>
                 </div>
             </nav>
         </div>
     </header>
+
     <main class="container">
         <section class="hero">
-            <div class="hero-eyebrow">SYSTEM LAYER · CONCEPTUAL OVERVIEW</div>
-            <h1>Home OS</h1>
-            <p class="hero-lead">Conceptual overview of an internal household operating architecture built on structured data, event logs, and clear contour separation.</p>
+            <div class="hero-eyebrow">VER-004 · DRAFT 0.1 · POSTGRESQL CENTRAL KERNEL · TARGET: 31 MAY 2027</div>
+            <h1>Dmitry Lab Home Operating System</h1>
+            <p class="hero-lead">
+                Knowledge Kernel Architecture establishing a reliable, extensible PostgreSQL data foundation
+                across five mandatory domains, deterministic database rules, controlled AI workflows,
+                and verifiable backup and archival procedures.
+            </p>
         </section>
+
         <section class="section">
-            <div class="section-head"><h2>Core Domains</h2><p>Operational domains across the Home OS concept.</p></div>
-            <div class="grid-4">
-                <div class="panel"><h3>Finance</h3><p class="muted">Verified balances and audit history.</p></div>
-                <div class="panel"><h3>Gardening</h3><p class="muted">Event-sourced lifecycle and stock logs.</p></div>
-                <div class="panel"><h3>Repair</h3><p class="muted">Maintenance and physical system upkeep.</p></div>
-                <div class="panel"><h3>Textile &amp; Dev</h3><p class="muted">Craft operations and software tooling.</p></div>
+            <div class="section-head">
+                <h2>Five Mandatory Domains</h2>
+                <p>Core scope of VER-004 with domain autonomy and shared architectural standards.</p>
+            </div>
+            <div class="grid-3">
+                <div class="panel"><div class="stage-code">DOMAIN 01</div><h3>Finance</h3><p class="muted">Auditable ledger history, selective immutability, and controlled corrections.</p></div>
+                <div class="panel"><div class="stage-code">DOMAIN 02</div><h3>Gardening</h3><p class="muted">Lifecycle states, resource measurements, and event-driven stock tracking.</p></div>
+                <div class="panel"><div class="stage-code">DOMAIN 03</div><h3>Repair</h3><p class="muted">Diagnostics, maintenance, restoration, and physical equipment upkeep.</p></div>
+                <div class="panel"><div class="stage-code">DOMAIN 04</div><h3>Textile</h3><p class="muted">Physical objects, usable area resources, and craft transformation processes.</p></div>
+                <div class="panel"><div class="stage-code">DOMAIN 05</div><h3>Development</h3><p class="muted">Schemas, DDL standards, PWA modules, automation, and documentation.</p></div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-head">
+                <h2>Evolution &amp; Responsibilities</h2>
+                <p>From VER-001 legacy records to VER-004 Knowledge Kernel and clear layer boundaries.</p>
+            </div>
+            <div class="grid-2">
+                <article class="panel">
+                    <div class="stage-code">VER-001 → VER-004</div>
+                    <h3>Architectural Progression</h3>
+                    <p class="muted">
+                        <strong>VER-001:</strong> Paper records &amp; Apple Numbers. <strong>VER-002:</strong> Initial immutable ledger &amp; layered concepts.
+                        <strong>VER-003:</strong> PostgreSQL migration &amp; SQL logic. <strong>VER-004:</strong> Knowledge Kernel, modular domains,
+                        data ingress, and intelligent LLM interaction.
+                    </p>
+                </article>
+                <article class="panel">
+                    <div class="stage-code">LAYER BOUNDARIES</div>
+                    <h3>Responsibility Model</h3>
+                    <p class="muted">
+                        <strong>PostgreSQL:</strong> Authoritative source of truth, constraints, deterministic rules.
+                        <strong>Python:</strong> Orchestration &amp; external integration. <strong>Reflex / PWA:</strong> UI &amp; workflows.
+                        <strong>AI / LLM:</strong> Assistance &amp; extraction — never an independent source of truth.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-head">
+                <h2>Ontology, Cross-Domain Links &amp; Sequence</h2>
+                <p>Core concepts, process model, and agreed implementation order.</p>
+            </div>
+            <div class="grid-2">
+                <article class="panel">
+                    <div class="stage-code">ONTOLOGY &amp; PROCESS</div>
+                    <h3>Core Concepts &amp; Transitions</h3>
+                    <p class="muted">
+                        Formalizes Entity, Object (physical, digital, abstract), Property, Resource, Process, Event,
+                        State, Measurement, Time, Location, Actor, Document, and Task around
+                        <code>Process = f(Object, Parameters, Conditions) → State Transition</code>, with provenance
+                        and explicit confidence/verification states across databases.
+                    </p>
+                </article>
+                <article class="panel">
+                    <div class="stage-code">ROADMAP (STAGES 1–5)</div>
+                    <h3>Implementation Sequence</h3>
+                    <p class="muted">
+                        <strong>1.</strong> Stabilize routine interface input &amp; ingress. <strong>2.</strong> Formalize core data architecture
+                        &amp; cross-domain linking. <strong>3.</strong> Connect interactive LLM via API Manager.
+                        <strong>4.</strong> Complete five domains &amp; infrastructure. <strong>5.</strong> Stabilization, backups, archival &amp; release.
+                    </p>
+                </article>
             </div>
         </section>
     </main>
+
     <footer class="site-footer">
         <div class="container footer-inner">
             <span>Dmitry Lab · Dmitry Melikhov</span>
             <a href="../index.html" class="mono" style="font-size:12px;color:var(--accent-teal);text-decoration:none;">← PORTAL HOME</a>
         </div>
     </footer>
+
     <script src="../js/nav.js"></script>
 </body>
 </html>
