@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "ledger-core",
+    "title": "Ledger & Audit Engine",
+    "direction": "digital-systems",
+    "status": "Active",
+    "summary": "PostgreSQL UUID transaction core, sign-inverted refunds, AIVE validation, and Reflex PWA modules."
+  },
+  {
+    "slug": "home-os-concept",
+    "title": "Home OS Architecture",
+    "direction": "household-erp",
+    "status": "Concept",
+    "summary": "Unified household operating model separating data structures, event history, and standalone interfaces."
+  },
+  {
+    "slug": "repair-domain",
+    "title": "Repair & Upkeep",
+    "direction": "household",
+    "status": "Ongoing",
+    "summary": "Practical equipment maintenance, restoration, and technical upkeep on a dedicated page."
+  }
+]

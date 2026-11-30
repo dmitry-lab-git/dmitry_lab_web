@@ -1,0 +1,49 @@
+[
+  {
+    "slug": "digital-systems",
+    "code": "03 · DIGITAL SYSTEMS",
+    "title": "Digital Systems",
+    "summary": "Software architecture, relational databases, ETL pipelines, audit and AI validation, Reflex PWA modules, backups, secret vault, and automation — traced through the evolution of Ledger.",
+    "ledgerTitle": "Ledger Evolution (UVR-000 .. UVR-057)",
+    "ledgerSubtitle": "From a handwritten 429-entry registry and Numbers exports to PostgreSQL/UUID, AIVE auditing, Reflex PWA, backups, and agent workflows.",
+    "ledgerStages": [
+      {
+        "stage": "UVR-000 .. UVR-011 · VER-002..VER-003",
+        "title": "Origins, PostgreSQL Migration & Calculation Core",
+        "text": "The handwritten ledger of 429 entries (UVR-000/044) and Numbers exports (FLW-030, FLW-036, FLW-037) were migrated into PostgreSQL via ETL 1-1756. Implemented balance calculation via AccountEffect, refresh_ledger and refresh_account_state_report functions, discrepancy checks, and the reports.v_active_account_report view."
+      },
+      {
+        "stage": "UVR-012 .. UVR-017 · VER-003",
+        "title": "UUID Registry, Audit Schema, AIVE & Reflex PWA",
+        "text": "Migrated transactions to UUID storage and introduced an isolated audit schema with transactions_fullfields. Deployed a 4-stage audit pipeline with AI Validation Engine (Gemini API, ai_notes, trust_score < 8), incident review, and the Reflex PWA interface with dicts lookup management and snapshots."
+      },
+      {
+        "stage": "UVR-018 .. UVR-025 · VER-003..VER-004",
+        "title": "Database Cleanup, WSL, Return Inversion & Knowledge Kernel",
+        "text": "Removed legacy temporary tables, ran VACUUM ANALYZE, recorded Git snapshots (VER-003/VER-004), and established WSL reproducibility. Locked in sign inversion for refunds without expanding operation types and started the kernel schema for metadata graphs and Data Lineage."
+      },
+      {
+        "stage": "UVR-026 .. UVR-032 · VER-004",
+        "title": "Contragent Precedents, PWA Modules & Project Registry",
+        "text": "Added contragent precedent tracking (scoring and dispute workflow), the isolated Medicine PWA module (medicine schema), dictionaries management (dicts), and a cross-database project registry spanning ledger and household with reusable module templates."
+      },
+      {
+        "stage": "UVR-033 .. UVR-046 · VER-004",
+        "title": "Resilience, Backups, UUID Statuses & Doc Ingress Hub",
+        "text": "Built a 5-stage backup and /Archive pipeline with Google Drive replication and acknowledgment flags. Normalized transaction statuses to UUIDs (dicts.dict_statuses), decoupled binary documents from Git into a PostgreSQL BLOB registry, and added Doc Ingress Hub with AI triage."
+      },
+      {
+        "stage": "UVR-047 .. UVR-057 · VER-004",
+        "title": "Workers Telemetry, Vault, CTO Agent & GitHub Pages",
+        "text": "Deployed worker execution telemetry and SLA health views (reports.v_workers_health), an encrypted vault schema in platform_meta, the CTO Agent runtime over api_manager, and serialized cron git push / GitHub Pages deployment via fcntl.flock and concurrency queues."
+      }
+    ],
+    "topics": [
+      "PostgreSQL, UUID & Audit Schemas",
+      "ETL Pipelines, Reconciliation & Doc Ingress",
+      "Reflex PWA, Dicts & Project Registry",
+      "Cron Backups, Vault & Workers Telemetry"
+    ],
+    "links": ["household", "engineering", "household-erp", "research-projects"]
+  }
+]
